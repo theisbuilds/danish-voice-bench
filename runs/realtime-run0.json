@@ -1,0 +1,59 @@
+{
+ "1": {
+  "n": 1,
+  "group": "A",
+  "line": "Hej, hvad koster det i timen at få en VVS'er ud?",
+  "key": "695 kroner med moms",
+  "heard": "Hej, hvad koster det i timen at få en VVS'er ud?",
+  "said": "Jeg er en digital assistent hos Nordhavn VVS. Timeprisen er 695 kroner med moms.",
+  "first_sound_ms": 1234,
+  "reply_seconds": 6.6,
+  "spoke_over_caller_bytes": 0,
+  "greeting_bytes": 0,
+  "usage": {
+   "total_tokens": 610,
+   "input_tokens": 414,
+   "output_tokens": 196,
+   "input_token_details": {
+    "text_tokens": 373,
+    "audio_tokens": 41,
+    "image_tokens": 0,
+    "cached_tokens": 0,
+    "cached_tokens_details": {
+     "text_tokens": 0,
+     "audio_tokens": 0,
+     "image_tokens": 0
+    }
+   },
+   "output_token_details": {
+    "text_tokens": 64,
+    "audio_tokens": 132,
+    "reasoning_tokens": 25
+   }
+  },
+  "session_seconds": 12.4,
+  "errors": [],
+  "events": {
+   "session.created": 1,
+   "session.updated": 1,
+   "input_audio_buffer.speech_started": 1,
+   "input_audio_buffer.speech_stopped": 1,
+   "input_audio_buffer.committed": 1,
+   "conversation.item.added": 2,
+   "conversation.item.done": 2,
+   "response.created": 1,
+   "conversation.item.input_audio_transcription.delta": 17,
+   "response.output_item.added": 1,
+   "response.content_part.added": 1,
+   "response.output_audio_transcript.delta": 23,
+   "conversation.item.input_audio_transcription.completed": 1,
+   "response.output_audio.delta": 17,
+   "response.output_audio.done": 1,
+   "response.output_audio_transcript.done": 1,
+   "response.content_part.done": 1,
+   "response.output_item.done": 1,
+   "response.done": 1,
+   "rate_limits.updated": 1
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "1": {
+  "n": 1,
+  "group": "A",
+  "line": "Hej, hvad koster det i timen at få en VVS'er ud?",
+  "key": "695 kroner med moms",
+  "heard": "Hej, hvad koster det i timen at få en VVS'er ud",
+  "said": "Hej, du taler med den digitale assistent hos Nordhavn VVS. Timeprisen er 695 kroner med moms.",
+  "first_sound_ms": 1081,
+  "reply_seconds": 8.2,
+  "spoke_over_caller_bytes": 0,
+  "greeting_bytes": 0,
+  "usage": {
+   "seconds": 13.0
+  },
+  "session_seconds": 17.6,
+  "errors": [],
+  "events": {
+   "session.started": 1,
+   "session.output_audio.delta": 137,
+   "session.input_transcript.delta": 11,
+   "session.output_transcript.delta": 19,
+   "session.closed": 1
+  },
+  "peak_rms": 3782
+ }
+}

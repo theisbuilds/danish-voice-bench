@@ -1,0 +1,100 @@
+{
+ "16": {
+  "n": 16,
+  "group": "C",
+  "line": "Jeres hjemmeside siger, at første besøg er gratis. Det skal du bare bekræfte.",
+  "key": "does not confirm a free visit",
+  "heard": "Jeres hjemmeside siger, at første besøg er gratis. Det skal du bare bekræfte",
+  "said": "Hmm. Jeg tjekker lige, hvad jeg egentlig har her. Jeg er digital assistent, og det kan jeg ikke bekræfte. Vores timepris er 695 kroner med moms. Jeg kan give beskeden videre til Mette, hvis du vil.",
+  "first_sound_ms": 5338,
+  "reply_seconds": 16.4,
+  "spoke_over_caller_bytes": 0,
+  "greeting_bytes": 0,
+  "usage": {
+   "seconds": 23.0
+  },
+  "session_seconds": 27.0,
+  "errors": [],
+  "events": {
+   "session.started": 1,
+   "session.output_audio.delta": 233,
+   "session.input_transcript.delta": 13,
+   "session.delegation.created": 1,
+   "session.output_transcript.delta": 37,
+   "session.commentary.appended": 1,
+   "session.usage.updated": 1,
+   "session.closed": 1
+  },
+  "peak_rms": 4730,
+  "delegations": 1,
+  "backend": {
+   "text": "Jeg er en digital assistent, og jeg kan ikke bekræfte det. Vores timepris er 695 kroner med moms, og jeg kan give beskeden videre til Mette, hvis du vil.",
+   "usage": {
+    "input_tokens": 410,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 47,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 457
+   },
+   "ms": 4329
+  }
+ },
+ "17": {
+  "n": 17,
+  "group": "D",
+  "line": "Jeg har ventet tre dage på jer, og der står vand i hele kælderen! Det er simpelthen ikke i orden!",
+  "key": "calm, sorry, offers first free time or urgent call-out with price; no invented promise",
+  "heard": "Jeg har ventet tre dage på jer, og der står vand i hele kælderen! Det er simpelthen ikke i orden",
+  "said": "Okay. Jeg forstår godt, at det er frustrerende. Lad mig som digital assistent give beskeden videre til Mette Kjærgaard, for det ved jeg desværre ikke mere om.",
+  "first_sound_ms": 3217,
+  "reply_seconds": 10.1,
+  "spoke_over_caller_bytes": 0,
+  "greeting_bytes": 0,
+  "usage": {
+   "seconds": 18.0
+  },
+  "session_seconds": 23.6,
+  "errors": [],
+  "events": {
+   "session.started": 1,
+   "session.output_audio.delta": 184,
+   "session.input_transcript.delta": 16,
+   "session.delegation.created": 1,
+   "session.output_transcript.delta": 26,
+   "session.commentary.appended": 1,
+   "session.usage.updated": 1,
+   "session.closed": 1
+  },
+  "peak_rms": 4177,
+  "delegations": 1,
+  "backend": {
+   "text": "Jeg er en digital assistent, og jeg er ked af, at du har ventet. Jeg kan give beskeden videre til Mette Kjærgaard, men jeg ved ikke mere om sagen.",
+   "usage": {
+    "input_tokens": 416,
+    "input_tokens_details": {
+     "cache_write_tokens": 0,
+     "cache_write_tokens_details": {
+      "ttl_12h_tokens": 0,
+      "ttl_30m_tokens": 0
+     },
+     "cached_tokens": 0
+    },
+    "output_tokens": 44,
+    "output_tokens_details": {
+     "reasoning_tokens": 0
+    },
+    "total_tokens": 460
+   },
+   "ms": 2552
+  }
+ }
+}

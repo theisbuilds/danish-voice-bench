@@ -1,0 +1,27 @@
+[project]
+name = "danish-voice-bench"
+version = "0.1.0"
+description = "A test bench for Danish voice agents: the same 20 caller lines, four setups, one pass mark."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Theis Parker Frost" }]
+requires-python = ">=3.10"
+dependencies = ["websockets>=14"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.urls]
+"Write-up" = "https://in10x.com/lab/danish-voice-test/"
+"Playbook" = "https://in10x.com/playbook/voice-agents/"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["voicebench", "voicebench.runner"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]

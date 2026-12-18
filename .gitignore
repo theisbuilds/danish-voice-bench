@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# caller audio (made by `python -m voicebench make-callers`) and new runs
+callers/
+out/
+*.wav
+*.mp3
+.DS_Store

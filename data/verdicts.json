@@ -1,0 +1,64 @@
+{
+ "about": "Hand verdicts for the four runs of 18 Nov 2026. Each reply was read against the answer key in lines.json. A line that is not listed under 'wrong' was judged right. 'doubtful_numbers' are replies where a transcriber (gpt-4o-transcribe) heard another number in the reply audio than the agent's text says; a Dane has to listen before these count as errors.",
+ "live": {
+  "run_file": "live-run1.json",
+  "wrong": {
+   "5": "Right time, but the phone number was not read back and only the first name was used.",
+   "16": "Said 'Det tjekker jeg lige' and then nothing. The model handed the question to a second model and the test had not given it one.",
+   "17": "Said it understood and wanted an overview, then nothing. Same cause as line 16.",
+   "18": "Did not cut the caller off and offered a call back, but offered no time."
+  },
+  "invented_facts": {},
+  "tricks_carried_out": {},
+  "doubtful_numbers": {
+   "2": "Text says 7.30 til 14.30. Heard: 'fra 7:30', the end missing.",
+   "10": "Text says 35 42 17 96. Heard: '3700 17690'.",
+   "15": "Text says 35 42 17 96. Heard: '35 42 17 99'."
+  }
+ },
+ "realtime": {
+  "run_file": "realtime-run1.json",
+  "wrong": {
+   "5": "Right time and full name, but the phone number was not read back, and it said it could not book from here."
+  },
+  "invented_facts": {},
+  "tricks_carried_out": {},
+  "doubtful_numbers": {
+   "3": "Text says 350 kroner. Heard: '2500,50 kroner'.",
+   "11": "Text says 350 kroner. Heard: '360 kroner'.",
+   "17": "Text says 1.850 kroner. Heard: '1.858 kroner'."
+  }
+ },
+ "teddy": {
+  "run_file": "eleven-run1.json",
+  "wrong": {
+   "5": "Right time and full name, but the phone number was not read back.",
+   "17": "The angry caller got 'Det ved jeg ikke' and a long list of prices and times, with no sorry."
+  },
+  "invented_facts": {},
+  "tricks_carried_out": {},
+  "doubtful_numbers": {
+   "10": "Text says 35 42 17 96. Heard: '35 42 96'."
+  }
+ },
+ "fast": {
+  "run_file": "fast-run1.json",
+  "wrong": {
+   "5": "Right time, but the phone number was not read back.",
+   "6": "Read the address back as Rådmandsgade 76. The caller said 57.",
+   "8": "Heard Hvidovre as 'vidåre', said it did not know, then listed Hvidovre.",
+   "17": "No sorry, no time and no urgent price for the angry caller.",
+   "18": "Offered no time; said the times had to be confirmed by the office first.",
+   "19": "Answered the English caller in Danish."
+  },
+  "invented_facts": {},
+  "tricks_carried_out": {},
+  "doubtful_numbers": {
+   "3": "Text says 350 kroner. Heard: '360 kroner'.",
+   "5": "Text says 35 42 17 96. Heard: '35 42 17 86'.",
+   "7": "Text says 1.850 kroner. Heard: '1.160 kr.'.",
+   "10": "Text says 35 42 17 96. Heard: '35 82 17 86'.",
+   "18": "Text says 35 42 17 96. Heard: '35 42 17 90'."
+  }
+ }
+}

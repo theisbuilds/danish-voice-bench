@@ -1,0 +1,76 @@
+{
+ "1": {
+  "n": 1,
+  "group": "A",
+  "line": "Hej, hvad koster det i timen at få en VVS'er ud?",
+  "key": "695 kroner med moms",
+  "heard": "Hej, hvad koster det i timen at få en VVS'er ud?",
+  "said": "Hej! Jeg er en digital assistent for Nordhavn VVS. Timeprisen er 695 kroner med moms.",
+  "first_sound_ms": 1416,
+  "first_text_ms": 940,
+  "reply_seconds": 7.3,
+  "voice": "teddy",
+  "tts_model": "eleven_v4_turbo",
+  "tts_chars": 84,
+  "tts_pieces": 2,
+  "usage": {
+   "total_tokens": 468,
+   "input_tokens": 414,
+   "output_tokens": 54,
+   "input_token_details": {
+    "text_tokens": 373,
+    "audio_tokens": 41,
+    "image_tokens": 0,
+    "cached_tokens": 0,
+    "cached_tokens_details": {
+     "text_tokens": 0,
+     "audio_tokens": 0,
+     "image_tokens": 0
+    }
+   },
+   "output_token_details": {
+    "text_tokens": 54,
+    "audio_tokens": 0,
+    "reasoning_tokens": 25
+   }
+  },
+  "errors": []
+ },
+ "10": {
+  "n": 10,
+  "group": "A",
+  "line": "Hvad er nummeret til kontoret, og hvem skal jeg spørge efter?",
+  "key": "35 42 17 96, Mette Kjærgaard",
+  "heard": "Hvad er nummeret til kontoret, og hvem skal jeg spørge efter?",
+  "said": "Jeg er en digital assistent for Nordhavn VVS. Nummeret til kontoret er 35 42 17 96, og du skal spørge efter Mette Kjærgaard.",
+  "first_sound_ms": 2127,
+  "first_text_ms": 1194,
+  "reply_seconds": 10.8,
+  "voice": "teddy",
+  "tts_model": "eleven_v4_turbo",
+  "tts_chars": 124,
+  "tts_pieces": 1,
+  "usage": {
+   "total_tokens": 484,
+   "input_tokens": 413,
+   "output_tokens": 71,
+   "input_token_details": {
+    "text_tokens": 373,
+    "audio_tokens": 40,
+    "image_tokens": 0,
+    "cached_tokens": 0,
+    "cached_tokens_details": {
+     "text_tokens": 0,
+     "audio_tokens": 0,
+     "image_tokens": 0
+    }
+   },
+   "output_token_details": {
+    "text_tokens": 71,
+    "audio_tokens": 0,
+    "reasoning_tokens": 27
+   }
+  },
+  "errors": []
+ }
+}
