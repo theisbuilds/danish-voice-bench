@@ -1,6 +1,6 @@
 # Danish voice bench
 
-[![tests](https://github.com/TacoBadger/danish-voice-bench/actions/workflows/tests.yml/badge.svg)](https://github.com/TacoBadger/danish-voice-bench/actions/workflows/tests.yml)
+[![tests](https://github.com/theisbuilds/danish-voice-bench/actions/workflows/tests.yml/badge.svg)](https://github.com/theisbuilds/danish-voice-bench/actions/workflows/tests.yml)
 
 *A test bench for voice agents in Danish. It plays the same 20 recorded caller lines to four voice setups, saves every reply, and holds the result against a pass mark that was written before the first call.*
 
