@@ -14,7 +14,7 @@ from fakes import FakeModel, FakeVoice
 
 from voicebench.audio import RATE, read_wav, write_wav
 from voicebench.runner import run_setup
-from voicebench.runner.cascade import first_piece
+from voicebench.runner.cascade import Voice, first_piece
 from voicebench.runner.common import Endpoints, Keys
 from voicebench.runs import load_run
 from voicebench.setups import SETUPS, VOICES
@@ -107,6 +107,26 @@ def test_a_failed_call_is_logged_and_the_run_goes_on(tmp_path):
                                     out=tmp_path / "out", log=lambda s: None))
     saved = json.loads(resfile.read_text())
     assert saved["1"]["n"] == 1 and "error" in saved["1"]
+
+
+def test_two_pieces_on_one_connection_are_each_sent_once():
+    """Before Python 3.12 the reply to the first piece was left open, so the second piece
+    was sent, failed, and was sent again on a new connection: spoken once, billed twice."""
+    with FakeVoice() as fake:
+        voice = Voice("eleven_v4_turbo", VOICES["teddy"], "test-key", fake.url)
+        gen, st = {"t_first": None, "audio": bytearray()}, {"chars": 0}
+        for text in ("Første sætning.", "Anden sætning.", "Tredje sætning."):
+            voice.speak(text, gen, st)
+    assert [r["text"] for r in fake.requests] == ["Første sætning.", "Anden sætning.", "Tredje sætning."]
+    assert voice.retries == 0
+    assert len(gen["audio"]) == 3 * RATE // 10 * 2  # three pieces of 0.1 s, PCM16
+
+
+def test_cascade_runs_log_no_voice_retries(tmp_path):
+    model = FakeModel("text", REPLY, heard=LINE["text"])
+    with FakeVoice() as voice:
+        rec = run("teddy", tmp_path, model, voice.url)
+    assert rec["tts_retries"] == 0 and len(voice.requests) == 2
 
 
 def test_first_piece_for_the_voice():

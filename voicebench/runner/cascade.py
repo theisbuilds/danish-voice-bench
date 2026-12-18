@@ -84,13 +84,22 @@ class Voice:
             msg = r.read()[:300].decode("utf-8", "replace")
             self.conn = None
             raise RuntimeError(f"ElevenLabs {r.status}: {msg}")
-        while True:
-            b = r.read1(4096)
-            if not b:
-                break
-            if gen["t_first"] is None:
-                gen["t_first"] = time.monotonic()
-            gen["audio"] += b
+        try:
+            while True:
+                b = r.read1(4096)
+                if not b:
+                    break
+                if gen["t_first"] is None:
+                    gen["t_first"] = time.monotonic()
+                gen["audio"] += b
+        except Exception:
+            self.conn = None  # half-read reply: this connection cannot be used again
+            raise
+        finally:
+            # Before Python 3.12, read1() does not mark a reply with a Content-Length as finished
+            # when its last byte is read. Left open, the next piece on this connection is sent,
+            # fails with ResponseNotReady, and is sent a second time by the retry above.
+            r.close()
         st["chars"] += len(text)
 
 
